@@ -53,8 +53,8 @@ ram.runtime = "0M"
         autoupdate.strategy = "latest_github_commit"
 
         [resources.sources.ynh_build]
-        url = "https://github.com/Yunohost-Apps/jsoncrack_ynh/releases/download/v2026.09.14-a46d0d0a/jsoncrack.com_v2026.09.14-a46d0d0a_ynh.zip"
-        sha256 = "9c9c84e9c8aead0e0ee82548e3aa3dc8ecdc80aaa14a4eb304e332b590f46a71"
+        url = "https://github.com/Yunohost-Apps/jsoncrack_ynh/releases/download/v2026.11.25-c30e379d/jsoncrack.com_v2026.11.25-c30e379d_ynh.zip"
+        sha256 = "144f33afbb6348b104525158f3653ac72b9023fba1fd583711dbc451360f0fbe"
         format = "zip"
         extract = true
         in_subdir = true
