@@ -5,7 +5,7 @@ name = "JSON Crack"
 description.en = "Data visualization for JSON, YAML, XML, CSV formats and more"
 description.fr = "Visualisation de données pour les formats JSON, YAML, XML, CSV et autres"
 
-version = "2026.09.14~ynh1"
+version = "2026.11.25~ynh1"
 
 maintainers = ["oleole39"]
 
@@ -47,14 +47,14 @@ ram.runtime = "0M"
 
         [resources.sources.main]
         # This is not used as we are using git clone. It's only here for autoupdate.
-        url = "https://github.com/AykutSarac/jsoncrack.com/archive/a46d0d0adb098e12e577a083e87ead7f61f90098.tar.gz"
-        sha256 = "f3eaf13430771e38a9436b19e7457b522bcddadca93b8c82ceac7ada09037126"
+        url = "https://github.com/AykutSarac/jsoncrack.com/archive/c30e379df2c35af5f7d6e81476acf329d3980598.tar.gz"
+        sha256 = "e3ec69d0abf1decbe99faf07ada3573a9abd1ccafbd01c77ebcc1cdb1fa9da43"
         prefetch = false
         autoupdate.strategy = "latest_github_commit"
 
         [resources.sources.ynh_build]
-        url = "https://github.com/Yunohost-Apps/jsoncrack_ynh/releases/download/v2026.09.14-a46d0d0a/jsoncrack.com_v2026.09.14-a46d0d0a_ynh.zip"
-        sha256 = "9c9c84e9c8aead0e0ee82548e3aa3dc8ecdc80aaa14a4eb304e332b590f46a71"
+        url = "https://github.com/Yunohost-Apps/jsoncrack_ynh/releases/download/v2026.11.25-c30e379d/jsoncrack.com_v2026.11.25-c30e379d_ynh.zip"
+        sha256 = "3e881dc43b752aebe6ee308462c9359b1877871c007ab582fad558c4b37a9bc5"
         format = "zip"
         extract = true
         in_subdir = true
