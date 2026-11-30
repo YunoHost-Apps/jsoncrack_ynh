@@ -32,9 +32,9 @@ function ynh_optional_source_customizations {
     # SOURCE CUSTOMIZATION COMMANDS (OPTIONAL)
     #=================================================
     # Remove calls to premium (support encouraged via 'fund' parameter in the manifest.toml)
-    #~ sed -i '/const EditorChoiceModal =/{:Loop;N;/\n\s*);/!bLoop;/EditorChoiceModal/d}'  "./apps/www/src/pages/editor.tsx"                 # Remove call to Premium modal
-    #~ sed -i '/<EditorChoiceModal/d' "./apps/www/src/pages/editor.tsx"                                                                      # Remove call to Premium modal
-    sed -i '/process\.env\.NEXT/{:Loop;N;/\n\s*)}/!bLoop;/Upgrade to Pro/d}' "./apps/www/src/features/editor/Toolbar/index.tsx"           # Remove call to Premium (removes block delimited with START='{process.env.NEXT' and END=')}' which contains TARGET='Upgrade to Pro').
+    sed -i '/const EditorChoiceModal =/{:Loop;N;/\n\s*);/!bLoop;/EditorChoiceModal/d}'  "./apps/www/src/pages/editor.tsx"                 # Remove call to Premium modal
+    sed -i '/<EditorChoiceModal/d' "./apps/www/src/pages/editor.tsx"                                                                      # Remove call to Premium modal
+    #~ sed -i '/process\.env\.NEXT/{:Loop;N;/\n\s*)}/!bLoop;/Upgrade to Pro/d}' "./apps/www/src/features/editor/Toolbar/index.tsx"           # Remove call to Premium (removes block delimited with START='{process.env.NEXT' and END=')}' which contains TARGET='Upgrade to Pro').
     sed -i '/OpenInToDiagram/d' "./apps/www/src/features/editor/views/GraphView/index.tsx"                                                # Remove call to Premium modal
     sed -i '/<Button/{:Loop;N;/\n\s*<\/Button>/!bLoop;/ToDiagram/d}' "./apps/www/src/features/modals/NodeModal/index.tsx"                 # Remove call to Premium button
     sed -i '/FaChrome/d' "./apps/www/src/features/editor/Toolbar/index.tsx"                                                               # Remove ad for Chrome extension
