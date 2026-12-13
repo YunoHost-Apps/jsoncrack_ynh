@@ -5,7 +5,7 @@ name = "JSON Crack"
 description.en = "Data visualization for JSON, YAML, XML, CSV formats and more"
 description.fr = "Visualisation de données pour les formats JSON, YAML, XML, CSV et autres"
 
-version = "2026.11.25~ynh1"
+version = "2026.12.13~ynh1"
 
 maintainers = ["oleole39"]
 
@@ -47,8 +47,8 @@ ram.runtime = "0M"
 
         [resources.sources.main]
         # This is not used as we are using git clone. It's only here for autoupdate.
-        url = "https://github.com/AykutSarac/jsoncrack.com/archive/c30e379df2c35af5f7d6e81476acf329d3980598.tar.gz"
-        sha256 = "e3ec69d0abf1decbe99faf07ada3573a9abd1ccafbd01c77ebcc1cdb1fa9da43"
+        url = "https://github.com/AykutSarac/jsoncrack.com/archive/bf642ceb1a49fdf87a800c1c86c181b61f1d6499.tar.gz"
+        sha256 = "3d31c971954b6dd5b84fb2944fe4d7fce1f213b47bfc00843a78d94231ddc0c4"
         prefetch = false
         autoupdate.strategy = "latest_github_commit"
 
