@@ -54,7 +54,7 @@ ram.runtime = "0M"
 
         [resources.sources.ynh_build]
         url = "https://github.com/Yunohost-Apps/jsoncrack_ynh/releases/download/v2026.12.13-bf642ceb/jsoncrack.com_v2026.12.13-bf642ceb_ynh.zip"
-        sha256 = "88bcde14f972f138064443652eb704731d5cf71e8ca3399003a4710af3247381"
+        sha256 = "dd2d09bf65eaecf5859346424a3d82a54f359240545435aa423861e8af7a72cf"
         format = "zip"
         extract = true
         in_subdir = true
